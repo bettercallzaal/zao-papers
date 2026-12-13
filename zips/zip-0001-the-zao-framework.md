@@ -268,7 +268,7 @@ The ZAO operates autonomous agents for task coordination, research, and governan
 
 ### 7. Legal Structure
 
-**The ZAO itself:** a protocol of people and workflows. As of 2026, no current legal form or incorporation fits The ZAO correctly, so it has no entity of its own. Members keep their own work, wallets and data.
+**The ZAO itself:** a protocol of people and workflows. As of 2026, no current legal form fits it well. Members keep their own work, wallets and data.
 
 **Registered entity:** BCZ Strategies LLC (Delaware)
 
