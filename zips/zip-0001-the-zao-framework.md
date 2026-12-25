@@ -248,7 +248,7 @@ The ZAO operates autonomous agents for task coordination, research, and governan
 
 #### 6.2 ZAO Devz
 
-- **Role:** Group dispatch + hourly learning tip
+- **Role:** Group dispatch + hourly learning tip. ZAO DEVZ also runs all of The ZAO's socials.
 - **Interface:** Telegram (`@zaodevz_bot`)
 - **Source:** `bot/src/devz/` (ZAOOS repo)
 
