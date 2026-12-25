@@ -284,6 +284,7 @@ The ZAO operates autonomous agents for task coordination, research, and governan
 - **Discord:** Private community (invite-only)
 - **Farcaster:** @zaal (founder)
 - **X (Twitter):** @bettercallzaal (primary account)
+- **Socials:** ZAO DEVZ runs The ZAO's socials.
 - **ORDAO on-chain:** Respect-weighted voting, OREC executor on Optimism OP Mainnet
 
 ## Rationale
@@ -356,6 +357,7 @@ This ZIP synthesizes information from multiple research documents and on-chain q
 | Doc 056 (ORDAO & Respect Game, May 2026) | Research | OREC mechanics, voting system, Fibonacci scoring rationale |
 | ZAOOS codebase (`src/lib/respect/`, `src/app/api/fractals/`, `community.config.ts`) | Code | Verified contract addresses, vote weight calculations, Fibonacci curve |
 | Optimistic Etherscan (OREC contract) | On-chain | Transaction count, signer history, deployment block |
+| Zaal's word, 2026-12-04 (order ORD-1621) | Ruling | ZAO DEVZ runs The ZAO's socials (section 8) |
 
 **Verified claim checks (July 2026):**
 - Fractal running since 2024-07-30: Confirmed (Doc 981, `community.config.ts`)
